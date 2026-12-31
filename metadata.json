@@ -1,0 +1,6 @@
+{
+  "name": "small-tts Lab",
+  "description": "Browser port of rockyfellr/small-tts featuring offline neural text-to-speech synthesis, spectrogram inspection, and in-browser training adapted from the CMU ARCTIC SLT 1.05 HTS voice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
